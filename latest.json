@@ -1,6 +1,6 @@
 {
   "version": 1.1,
-  "build": 107,
+  "build": 108,
   "url": "",
-  "release_notes": "Adds woodland icons, a typewriter tagline and a matching field guide. Saved now sits directly above About."
+  "release_notes": "Enlarges the woodland illustrations and removes their decorative frames from the menus and field guide."
 }
