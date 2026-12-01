@@ -1,6 +1,6 @@
 {
   "version": 1.1,
-  "build": 101,
+  "build": 105,
   "url": "",
-  "release_notes": "Adds a rotating Curiosity Cabinet, a Saved menu for reading and removing stories, author credits, and release checks."
+  "release_notes": "Updates the menus to Latest Stories, Odd Finds, Wild Card, and Read Offline. Adds an illustrated help guide, shorter subtitles, and scrollable story previews."
 }
