@@ -2,7 +2,7 @@
 
 *Get lost.*
 
-An iPhone shortcut by SurfKraken for discovering unusual true stories, inventions and places.
+A woodland field guide for your iPhone by SurfKraken. Follow the signpost to browse publishers, the rabbit to a Wild Card, or the ribboned notebook to your saved stories.
 
 | Menu | What it opens |
 | --- | --- |
@@ -13,4 +13,4 @@ An iPhone shortcut by SurfKraken for discovering unusual true stories, invention
 | Saved | Read or remove the links and previews you saved for later. |
 | Read Offline | Open the last Odd Finds list or the built-in Wild Card collection. Full articles open on the publisher’s site. |
 
-Under About Rabbit Hole, choose How it works for the illustrated guide. Check for updates reads [latest.json](./latest.json) and compares build numbers. When a newer build has an iCloud link, Get update opens that version in Apple Shortcuts.
+Under About Rabbit Hole, choose How it works for the illustrated woodland field guide. Check for updates reads [latest.json](./latest.json) and compares build numbers. When a newer build has an iCloud link, Get update opens that version in Apple Shortcuts.
