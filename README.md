@@ -2,7 +2,7 @@
 
 *Get a little lost.*
 
-[Install Rabbit Hole on iPhone](https://www.icloud.com/shortcuts/77882527bc5e44b48d1cfe014e167db9)
+[Install Rabbit Hole on iPhone](https://www.icloud.com/shortcuts/a14853354f4344beba10e18122fe6404)
 
 A woodland field guide for your iPhone by SurfKraken. Follow the signpost to browse publishers, the rabbit to a Wild Card, or the ribboned notebook to your saved stories.
 
