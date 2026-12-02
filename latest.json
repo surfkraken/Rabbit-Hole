@@ -1,6 +1,6 @@
 {
   "version": 1.1,
-  "build": 111,
-  "url": "https://www.icloud.com/shortcuts/a14853354f4344beba10e18122fe6404",
-  "release_notes": "Restores the rabbit in the main menu and adds the new typewriter tagline."
+  "build": 112,
+  "url": "https://www.icloud.com/shortcuts/0bc62fbee8bd4b8f8adfddd860df7df4",
+  "release_notes": "Fixes startup when the last Odd Finds list is missing and uses a direct RSS address for each publisher."
 }
