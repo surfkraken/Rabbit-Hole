@@ -1,6 +1,6 @@
 {
-  "version": 1.1,
-  "build": 112,
-  "url": "https://www.icloud.com/shortcuts/0bc62fbee8bd4b8f8adfddd860df7df4",
-  "release_notes": "Fixes startup when the last Odd Finds list is missing and uses a direct RSS address for each publisher."
+  "version": 2.0,
+  "build": 205,
+  "url": "https://www.icloud.com/shortcuts/81a599457166461cbb1114ca7a49dc8c",
+  "release_notes": "Discover up to 20 stories each day, browse seven subjects and four archives, and save favorites in the Curiosity Cabinet. Updates now check automatically at launch."
 }
