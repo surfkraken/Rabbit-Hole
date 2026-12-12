@@ -1,18 +1,30 @@
 # Rabbit Hole
 
-*Get a little lost.*
+*Get yourself lost.*
 
-[Install Rabbit Hole on iPhone](https://www.icloud.com/shortcuts/0bc62fbee8bd4b8f8adfddd860df7df4)
+[Install Rabbit Hole on iPhone](https://www.icloud.com/shortcuts/81a599457166461cbb1114ca7a49dc8c)
 
-A woodland field guide for your iPhone by SurfKraken. Follow the signpost to browse publishers, the rabbit to a Wild Card, or the ribboned notebook to your saved stories.
+How does a jellyfish turn back its own biological clock? Open Rabbit Hole for a few minutes and see where a question like that takes you.
 
-| Menu | What it opens |
-| --- | --- |
-| Latest Stories | Start with Smithsonian Smart News and Hackaday. Shuffle sources for another pair. |
-| Browse sources | Choose Smithsonian Smart News, Hackaday, Amusing Planet, Atlas Obscura, Damn Interesting, Futility Closet, The Public Domain Review or BLDGBLOG. |
-| Odd Finds | A mix of recent and older stories from Amusing Planet and Atlas Obscura. Tap More Odd Finds to shuffle. |
-| Wild Card | Tap the featured headline for one of 15 handpicked stories. Find the full collection under Odd Finds. |
-| Saved | Read or remove the links and previews you saved for later. |
-| Read Offline | Open your last Odd Finds list. If the list is missing, read the 15 built-in stories. Full articles open on the publisher’s site. |
+Rabbit Hole is an Apple Shortcut by 🐙SurfKraken for discovering unusual true stories, forgotten history, science and mysteries.
 
-Under About Rabbit Hole, choose How it works for the illustrated woodland field guide. Rabbit Hole checks for updates automatically once per run after the first live feed request. Saved and Read Offline can open without contacting GitHub. To check manually, choose Check for updates. Both checks read [latest.json](./latest.json) and compare build numbers. When a newer build has an iCloud link, Get update opens that version in Apple Shortcuts.
+## Where to start
+
+- **Today’s Edition** gives you up to 20 discoveries that stay put for the day. Choose **More Stories** at the bottom for another page of unseen picks.
+- **Explore** lets you browse by subject, choose a publisher or open an archive from Futility Closet, Damn Interesting, JSTOR Daily or Wikipedia’s Unusual Articles.
+- **Curiosity Cabinet** keeps your saved stories and reading history. Open, share or remove a bookmark whenever you like.
+- **Settings** lets you choose a favorite subject, manage publishers, refresh stories and turn on offline mode. You’ll find the illustrated field guide under **About Rabbit Hole**.
+
+Open a story to read the original at the publisher’s site, see an available preview, share the link or save it to Safari Reading List.
+
+## Offline reading and privacy
+
+The shortcut includes over 1,000 starter stories. Cached previews and saved links stay available offline. Full articles generally require a connection.
+
+Your preferences, history, saved stories and cache live in `Shortcuts/Rabbit-Hole`. iCloud Drive may sync these files across your Apple devices. Rabbit Hole keeps your reading history and preferences out of publisher requests and update checks.
+
+No Rabbit Hole account, API key or AI model is required.
+
+## Updates
+
+When online, Rabbit Hole checks [latest.json](./latest.json) at launch. If a newer build is available, choose **Get update** to open the iCloud link or **Keep browsing** to continue. Offline mode pauses automatic checks.
