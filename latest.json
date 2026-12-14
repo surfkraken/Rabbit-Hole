@@ -1,6 +1,6 @@
 {
-  "version": 2.0,
-  "build": 205,
-  "url": "https://www.icloud.com/shortcuts/81a599457166461cbb1114ca7a49dc8c",
-  "release_notes": "Discover up to 20 stories each day, browse seven subjects and four archives, and save favorites in the Curiosity Cabinet. Updates now check automatically at launch."
+  "version": 2.1,
+  "build": 212,
+  "url": "https://www.icloud.com/shortcuts/e61612da66d845fb8d50274de850c3e6",
+  "release_notes": "Fresh picks on each run, fewer repeats, and separate storage for dismissals. The Curiosity Cabinet now checks that bookmarks were saved or removed."
 }
